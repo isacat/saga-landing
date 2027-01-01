@@ -371,7 +371,7 @@ nav {
   /* Nav  cache le CTA, garde juste le logo */
   nav { padding:14px 20px; }
   .nav-logo { font-size:15px; }
-  .nav-cta { display:none; }
+  .nav-cta { padding:8px 12px; font-size:12px; }
 
   /* Hero */
   .hero { padding:100px 20px 60px; }
@@ -1047,7 +1047,7 @@ footer {
 
 <!-- NAV -->
 <nav>
-  <a href="/" class="nav-logo" aria-label="Saga - Accueil">
+  <a href="index.html" class="nav-logo" aria-label="Saga - Accueil">
     <svg width="24" height="24" viewBox="0 0 72 72" fill="none" aria-hidden="true" focusable="false">
       <path d="M36 10C36 10 24 18 24 29C24 37 29 41 36 41C43 41 48 37 48 29C48 18 36 10 36 10Z" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
       <path d="M36 41C36 41 24 47 24 56C24 63 29 66 36 66C43 66 48 63 48 56C48 47 36 41 36 41Z" stroke="white" stroke-width="2.5" stroke-linecap="round" stroke-linejoin="round"/>
@@ -1071,19 +1071,21 @@ footer {
     <div class="horbit h8"><div class="hdot"></div></div>
   </div>
   <div class="hero-content">
-    <div class="hero-badge">✦ &nbsp;📱 App mobile · Disponible le 14 juillet</div>
+    <div class="hero-badge">✦ &nbsp;📱 Disponible sur le web · App mobile bientôt</div>
     <h1 class="hero-title">Comprends ce qui te bloque.<br><span>Avance pour de vrai.</span></h1>
     <p class="hero-sub">Une application de carnets interactifs de 12 jours pour comprendre tes blocages et passer à l'action.</p>
 
  
+      <a href="https://app.mysaga.fr/" class="hero-cta" style="display:flex;justify-content:center;margin-bottom:18px;">Essayer Saga sur le web →</a>
+      <div style="font-size:13px;color:rgba(255,255,255,0.55);text-align:center;margin-bottom:10px;">Tu préfères l'app mobile ? Laisse ton email.</div>
       <form class="waitlist-form" id="waitlistForm1" novalidate>
         <input class="waitlist-input" type="email" name="email" placeholder="ton@email.com" autocomplete="email"/>
         <button class="waitlist-btn" type="submit">Rejoindre →</button>
       </form>
       <div class="waitlist-error" id="waitlistError1">Cet email ne semble pas valide.</div>
-      <div class="waitlist-success" id="waitlistSuccess1">🎉 C'est noté ! Tu seras parmi les premiers le 14 juillet.</div>
+      <div class="waitlist-success" id="waitlistSuccess1">🎉 C'est noté ! On t'écrit dès la sortie de l'app mobile.</div>
       <div style="font-size:12px;color:rgba(255,255,255,0.25);text-align:center;margin-top:12px;">
-        Aucun engagement · Juste un email le jour du lancement
+        Aucun engagement · Juste un email à la sortie de l'app mobile
       </div>
     </div>
   </div>
@@ -1733,7 +1735,7 @@ footer {
   </div>
 
   <p class="profil-sub anim-fade-up anim-stagger-2">28 profils possibles • Construits à partir de 8 dimensions clés pour passer à l'action</p>
-  <a href="#final-cta" class="profil-cta-btn anim-fade-up anim-stagger-3">Rejoindre la liste d'attente →</a>
+  <a href="https://app.mysaga.fr/" class="profil-cta-btn anim-fade-up anim-stagger-3">Essayer Saga sur le web →</a>
 
 </section>
 
@@ -1743,18 +1745,18 @@ footer {
 
   <section class="final-cta" id="final-cta">
   <div class="final-cta-bg"></div>
-  <h2 class="final-cta-title anim-fade-up">Sois parmi<br>les premiers.</h2>
-  <p class="final-cta-sub anim-fade-up anim-stagger-1">Saga sort le 14 juillet. Inscris-toi maintenant pour être notifié et accéder en avant-première.</p>
+  <h2 class="final-cta-title anim-fade-up">L'app mobile<br>arrive bientôt.</h2>
+  <p class="final-cta-sub anim-fade-up anim-stagger-1">Saga est déjà accessible <a href="https://app.mysaga.fr/" style="color:inherit;text-decoration:underline;">sur le web</a>. Inscris-toi pour être prévenu·e de la sortie de l'app mobile.</p>
   <div class="reveal" style="width:100%;"><form class="waitlist-form" id="waitlistForm2" novalidate>
         <input class="waitlist-input" type="email" name="email" placeholder="ton@email.com" required autocomplete="email"/>
         <button class="waitlist-btn" type="submit">Rejoindre →</button>
       </form>
       <div class="waitlist-error" id="waitlistError2">Cet email ne semble pas valide.</div>
-      <div class="waitlist-success" id="waitlistSuccess2">🎉 C'est noté ! Tu seras parmi les premiers le 14 juillet.</div></div>
+      <div class="waitlist-success" id="waitlistSuccess2">🎉 C'est noté ! On t'écrit dès la sortie de l'app mobile.</div></div>
   <div class="final-meta reveal">
     <span>Gratuit</span>
     <div class="hmeta-dot"></div>
-    <span>Avant-première</span>
+    <span>Sur le web</span>
     <div class="hmeta-dot"></div>
     <span>Sans engagement</span>
   </div>
